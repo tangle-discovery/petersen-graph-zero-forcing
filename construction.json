@@ -1,0 +1,11 @@
+{
+ "program": "zero-forcing-pn3",
+ "field": "generalized-petersen",
+ "instance": "small-n-forcing",
+ "value": 1,
+ "claims": "known",
+ "artifact": {
+  "n": 11,
+  "set": [0, 1, 2, 3, 4, 5, 6]
+ }
+}
